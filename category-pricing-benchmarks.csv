@@ -1,0 +1,10 @@
+category_code,category,tools_sampled,tiers_parsed,numeric_floor_tools,entry_p25_usd,entry_median_usd,entry_p75_usd,mid_tier_median_usd,top_public_median_usd,free_tier_share_pct,custom_enterprise_share_pct,annual_toggle_share_pct
+CAT-01,Copywriting and content,53,143,45,19,29,59,74,99,41.5,17.0,11.3
+CAT-02,Image and video,71,209,68,12,21,36,46,79,46.5,36.6,21.1
+CAT-03,SEO and AI visibility,74,199,64,39,96,209,199,317,20.3,29.7,18.9
+CAT-04,Sales prospecting and outreach,146,357,122,30,69,200,199,299,35.6,24.7,8.2
+CAT-05,Paid ads and retail media,48,135,41,30,50,129,150,250,22.9,31.2,8.3
+CAT-06,Social listening,63,163,55,29,79,182,160,249,27.0,15.9,11.1
+CAT-07,Conversion and lifecycle,57,132,46,19,49,100,87,100,45.6,29.8,7.0
+CAT-08,Analytics and attribution,14,37,10,45,84,212,188,204,21.4,35.7,14.3
+CAT-09,Marketing operations and agents,42,101,35,27,79,287,149,200,35.7,40.5,16.7

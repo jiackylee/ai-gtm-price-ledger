@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "AI GTM Price Ledger"
+type: dataset
+authors:
+  - name: "Awesome Marketing Agents"
+date-released: "2026-12-23"
+version: "2026.12.3"
+license: CC-BY-4.0
+url: "https://awesomemarketingagents.com/prices/"
+keywords:
+  - "SaaS pricing"
+  - "AI sales software"
+  - "AI marketing software"
+  - "AI SDR"
+  - "software procurement"
